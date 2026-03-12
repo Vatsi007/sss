@@ -1,2 +1,2 @@
-print("Version 999")
-print("Vatsi ")
+print("Version fire")
+print("Vatsi  and fire ")
